@@ -1,0 +1,5 @@
+outs:
+- md5: 14b0377a4bd77f56a9176c5eeb035439
+  size: 431
+  hash: md5
+  path: delivery_data.csv
